@@ -13,3 +13,6 @@ This wiki is divided in several parts.
 - Edition Menu guide
 
 - Recon asset guide
+
+- Configuration guide for the administrator
+
