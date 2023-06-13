@@ -1,6 +1,6 @@
 # Main Screen
 
-- On the top right corner of your screen you could see the Edition Menu.
+- On the top right corner of your screen you could see the Option Menu.
 
 ![option menu](https://github.com/Frigondin/DCSBattleground/assets/132757081/c42e90b8-8602-4108-a6c0-6d36a4edb1c1)
 
@@ -13,11 +13,11 @@
 ![gtm](https://github.com/Frigondin/DCSBattleground/assets/132757081/7156ab78-db71-4e70-9d63-123330b5d630)
 
 
-# Edition Menu
+# Option Menu
 
 This menu allows you to show/hide several sub menu
 
-- Show/hide Drawaing Menu 
+- Show/hide Edition Menu 
 ![drawing menu](https://github.com/Frigondin/DCSBattleground/assets/132757081/45617094-b7b9-4fbd-bb93-92953105e567) 
 
 - Show/hide Map Detail 
