@@ -1,6 +1,6 @@
 # Main Screen
 
-- On the top right corner of your screen you could see the Option Menu.
+- On the top right corner of your screen you could see the Edition Menu.
 
 ![option menu](https://github.com/Frigondin/DCSBattleground/assets/132757081/c42e90b8-8602-4108-a6c0-6d36a4edb1c1)
 
@@ -13,7 +13,7 @@
 ![gtm](https://github.com/Frigondin/DCSBattleground/assets/132757081/7156ab78-db71-4e70-9d63-123330b5d630)
 
 
-# Option Menu
+# Edition Menu
 
 This menu allows you to show/hide several sub menu
 
